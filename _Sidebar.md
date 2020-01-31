@@ -1,3 +1,4 @@
+# OldWolv
 * [Bot Permission Groups](https://github.com/underscore11code/oldwolv/wiki/Bot-Permissions)
 * Modules
   * [About](https://github.com/underscore11code/oldwolv/wiki/About-Module)

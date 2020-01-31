@@ -4,7 +4,7 @@ The Config module has commands for getting and setting config options.
 
 `staff` Lists all *Server Staff* roles, both manually and automatically recognized.
 
-`disable <command>`, enable <command>` Disables or enables a command in the server. *Server Admins* override this check.
+`disable <command>`, `enable <command>` Disables or enables a command in the server. *Server Admins* override this check.
 
 `disabled` Lists all disabled commands.
 
